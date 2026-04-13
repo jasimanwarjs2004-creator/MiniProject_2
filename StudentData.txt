@@ -1,0 +1,46 @@
+### 1. **Retrieve Specific Data**
+- **Find the list of students with a specific `StudentID` and `Age`
+
+- **List students of a certain age across different IDs
+
+---
+
+### 2. **Filter Data**
+- **Exclude Specific Students
+- **Find names starting with "P"
+
+---
+
+### 3. **Aggregate Queries**
+- **Maximum and Minimum Math Scores:**
+- **Sum of Writing Scores:**
+- **Average Placement Score:**
+
+---
+
+### 4. **Sorting and Grouping**
+- **Alphabetical Order of Names:**
+- **Unique Names in the Table:**
+
+---
+
+### 5. **Conditional Queries**
+- **Categorize Math Scores into Grades:**
+- **Find Second Highest GPA:**
+---
+
+### 6. **Ranking**
+- **Rank Students by History Scores:**
+- **Students with Second Highest English Scores (Grouped by Gender):**
+
+---
+
+### 7. **Handling Absences**
+- **Find Students with Absences Greater Than 20 Days:**
+
+---
+
+### 8. **Last Records and Odd Rows**
+- **Last Five Records by ID:**
+- **Show Odd Rows Only based on ID:**
+---
